@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3e5ab; /* Колір "пряжене молоко" */
+  color: #4b3621; /* Темно-коричневий текст */
+}
+
+.App {
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Контейнер для головної частини */
+.game-area {
+  display: flex;
+  justify-content: space-around; /* Розподілити простір */
+  padding: 20px;
+  flex-wrap: wrap; /* Щоб на мобільному не ламалося */
+}
+
+/* Стиль для карток */
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin: 10px;
+  min-width: 300px;
+}
+
+button {
+  background-color: #6f4e37;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #8b5a2b;
+}
+.itemStyle {
+  display: 'flex';
+  justify-content: 'space-between';
+  alignItems: 'center';
+  padding: '10px';
+  borderBottom: '1px solid #eee';
+};

@@ -1,11 +1,20 @@
 import './App.css';
-import Header from './components/Header'; // <-- Імпортуємо
+import Header from './components/Header';
+import Menu from './components/Menu';
+import CoffeeMachine from './components/CoffeeMachine';
 
 function App() {
   return (
     <div className="App">
-      <Header/>
-      <h1>Кавоварка: Front-end</h1>
+      <Header />
+      
+      <div className="game-area">
+        {/* Ліва колонка - Меню */}
+        <Menu />
+        
+        {/* Права колонка - Сама машина */}
+        <CoffeeMachine />
+      </div>
     </div>
   );
 }
