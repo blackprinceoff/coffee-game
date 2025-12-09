@@ -50,3 +50,31 @@ button:hover {
   padding: '10px';
   borderBottom: '1px solid #eee';
 };
+
+/* Анімація для смужки прогресу */
+.progress-container {
+  width: 80%;
+  height: 20px;
+  background-color: #555;
+  border-radius: 10px;
+  margin: 20px auto;
+  overflow: hidden;
+  border: 2px solid #fff;
+}
+
+.progress-bar {
+  height: 100%;
+  background-color: #4caf50; /* Зелений колір */
+  width: 0%;
+  transition: width 0.1s linear;
+}
+
+/* Клас, який запускає анімацію */
+.filling {
+  animation: fillBar 1.5s linear forwards;
+}
+
+@keyframes fillBar {
+  0% { width: 0%; }
+  100% { width: 100%; }
+}
